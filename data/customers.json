@@ -1,0 +1,12 @@
+[
+  {"name": "小明",    "city": "北京",    "product": "Pro 版"},
+  {"name": "Alice",   "city": "New York","product": "Premium"},
+  {"name": "Satoshi", "city": "Tokyo",   "product": "Gold"},
+  {"name": "Anna",    "city": "Paris",   "product": "Classic"},
+  {"name": "Carlos",  "city": "Madrid",  "product": "Pro"},
+  {"name": "Raj",     "city": "Mumbai",  "product": "Plus"},
+  {"name": "Hanna",   "city": "Berlin",  "product": "Ultra"},
+  {"name": "Léo",     "city": "Montréal","product": "Lite"},
+  {"name": "Yuki",    "city": "Osaka",   "product": "Pro"},
+  {"name": "Nadia",   "city": "Dubai",   "product": "Premium"}
+]

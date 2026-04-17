@@ -1,0 +1,23 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+credentials.json
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+.DS_Store
+
+# Remotion output
+out/
+build/
+.remotion-cache/
+
+# IDE
+.vscode/
+.idea/
+*.swp
