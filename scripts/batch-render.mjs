@@ -30,7 +30,8 @@ async function main() {
   });
 
   for (const row of rows) {
-    const safeName = row.name.replace(/[^\w-]/g, '_');
+    // 保留 Unicode（中日韩文名字），只去掉文件系统非法字符
+    const safeName = row.name.replace(/[\s\/\\:*?"<>|]/g, '_');
     const outFile = path.join(outDir, `${safeName}.mp4`);
     if (fs.existsSync(outFile)) {
       console.log(`[Factory] Skip existing: ${outFile}`);
